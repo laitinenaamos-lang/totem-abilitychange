@@ -1,0 +1,17 @@
+name: TotemOfLife
+version: 2.3.0
+main: com.example.totem.TotemOfLifePlugin
+api-version: '1.21'
+description: A Totem of Undying with a projectile force field that survives its own pop and strikes back when it saves you.
+commands:
+  givetotem:
+    description: Gives a Totem Of Life to yourself or another player.
+    usage: /<command> [player]
+    permission: totemoflife.give
+  totemability1:
+    description: Summons two vindicators and a totem-shielded Evoker that attack the nearest other player.
+    usage: /<command>
+permissions:
+  totemoflife.give:
+    description: Allows /giveTotem.
+    default: op
